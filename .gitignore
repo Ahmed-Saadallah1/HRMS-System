@@ -24,6 +24,10 @@ Thumbs.db
 *.userosscache
 *.sln.docstates
 
+# Visual Studio solution files (LOCAL MACHINE ONLY)
+HRMS.sln
+*.sln
+
 # Visual Studio solution/workspace extras
 *.vsconfig
 *.v22.suo
@@ -54,7 +58,6 @@ x86/
 *.pdb
 *.ipch
 
-
 # ===========================
 # DATABASE / LOG FILES
 # ===========================
@@ -83,7 +86,9 @@ __pycache__/
 # deliverables/*
 # !deliverables/.gitkeep
 
-# ASP.NET local config (secrets/connection strings)
+# ===========================
+# ASP.NET LOCAL CONFIG
+# ===========================
 appsettings.Development.json
 appsettings.*.Development.json
 **/appsettings.Development.json
